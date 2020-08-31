@@ -12,3 +12,6 @@
 |_CullMode|数値|0: Off, 1: Front, 2: Back|
 |_LightColorAttenuation|0.0||
 
+
+https://note.com/suzutsuk1/n/n7039f612de19  
+げっ、LightColorAttenuation 大事なのか;;
