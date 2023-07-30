@@ -3,22 +3,22 @@
 ## キャラクター予定
 
 ### ドロッサー
-droccer   
+DROCCEER   
 たくさん浮遊している小型機。
 
 ### キーダー
-kida   
+KIDA   
 中サイズ機。バリア張れる。
 
 ### エクスパンダー
-expander   
+EXPANDER   
 重い機体。白黒のカラーリング。
 
 ### カシオペア
-cassiopeia   
+CASSIOPEIA   
 スピード機。変形しない。
 
 ### ガルトータス
-garu tortoise   
+GARU TORTOISE    
 ボス。
 
